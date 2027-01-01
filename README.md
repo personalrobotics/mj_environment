@@ -1,5 +1,13 @@
 # mj_environment
 
+> **Retired and archived** ([#69](https://github.com/personalrobotics/mj_environment/issues/69)). It receives no maintenance, and its last release is `v1.1.0`. No maintained project uses it: Geodude 4.0 and ADA moved to [ssrobot](https://github.com/personalrobotics/ssrobot) ([geodude#213](https://github.com/personalrobotics/geodude/issues/213)). New work belongs in ssrobot's MuJoCo runtime:
+>
+> | mj_environment | Successor in ssrobot |
+> | --- | --- |
+> | Objects in a MuJoCo scene (`Environment`, `ObjectRegistry`) | An application's scene MJCF, composed with the robot by `MujocoRuntime`, whose top-level free bodies are objects ([MuJoCo runtime](https://github.com/personalrobotics/ssrobot/blob/main/docs/mujoco.md#scene-and-attachments)) |
+> | Forking the simulation to evaluate a plan (`fork`, `sync`) | Planning on a `SceneSnapshot` through a planning scene, which never touches the live simulation ([planning scenes](https://github.com/personalrobotics/ssrobot/blob/main/docs/mujoco.md#planning-scenes)) |
+> | Object poses and tracking (`ObjectTracker`) | Scene channels, one pose per object, read at the same instant as the joints ([scene channels](https://github.com/personalrobotics/ssrobot/blob/main/docs/mujoco.md#scene-channels)) |
+
 Dynamic object management for MuJoCo simulations.
 
 ## The Problem
